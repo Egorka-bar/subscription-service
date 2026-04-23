@@ -19,7 +19,7 @@
 - **Go** 1.21
 - **PostgreSQL** 15
 - **Docker & Docker Compose**
-- **gorilla/mux** – HTTP路由器
+- **gorilla/mux** – HTTP
 - **lib/pq** – драйвер PostgreSQL
 - **google/uuid** – генерация UUID
 - **joho/godotenv** – работа с .env
